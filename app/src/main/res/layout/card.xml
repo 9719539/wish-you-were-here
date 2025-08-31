@@ -1,0 +1,47 @@
+<!-- custom_card_item.xml -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:padding="8dp"
+    android:elevation="4dp"
+    android:layout_gravity="center">
+
+    <!-- Content inside the card: Image, Text, Rating -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center">
+
+<!-- ImageView for Location Image -->
+<ImageView
+    android:id="@+id/locationImage"
+    android:layout_width="150dp"
+    android:layout_height="150dp"
+    android:layout_marginBottom="2dp" />
+
+<!-- Title TextView for Location -->
+<TextView
+    android:id="@+id/locationTitle"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text=""
+    android:textSize="16sp"
+    android:textColor="#000"
+    android:layout_marginBottom="2dp"/>
+
+    <!-- Rating value TextView for Location -->
+    <TextView
+        android:id="@+id/locationRating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="16sp"
+        android:textColor="#000"
+        android:layout_marginBottom="8dp"/>
+
+</LinearLayout>
+    </FrameLayout>
+
+

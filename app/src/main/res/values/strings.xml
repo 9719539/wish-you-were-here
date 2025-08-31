@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Wish you were here</string>
+
+<!--    loc 1-->
+    <string name="loc1_name">Princes Bridge</string>
+    <string name="loc1_cityStateCountry">Melbourne, Victoria, Australia</string>
+    <string name="loc1_lastVisitDate">2025-06-05</string>
+    <string name="loc1_rating">4</string>
+<!--    loc 2-->
+    <string name="loc2_name">RMIT Francis\' Building</string>
+    <string name="loc2_cityStateCountry">Melbourne, Victoria, Australia</string>
+    <string name="loc2_lastVisitDate">2025-05-01</string>
+    <string name="loc2_rating">5</string>
+<!--    loc 3-->
+    <string name="loc3_name">Flinder\'s St Station</string>
+    <string name="loc3_cityStateCountry">Melbourne, Victoria, Australia</string>
+    <string name="loc3_lastVisitDate">2025-08-10</string>
+    <string name="loc3_rating">2</string>
+<!--    loc 4-->
+    <string name="loc4_name">Hosier\'s Lane</string>
+    <string name="loc4_cityStateCountry">Melbourne, Victoria, Australia</string>
+    <string name="loc4_lastVisitDate">2025-07-15</string>
+    <string name="loc4_rating">2.8</string>
+</resources>
